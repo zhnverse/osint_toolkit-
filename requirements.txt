@@ -1,0 +1,11 @@
+Pillow
+piexif
+pypdf
+python-docx
+dnspython
+python-whois
+shodan
+requests
+colorama
+tabulate
+pytest
